@@ -11,6 +11,11 @@ To give you a summary of the website created. I created a website talking about 
 Page One 
 
 
+![Web2](https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/b33d4804-3021-4eb8-82fd-fc5e8b69f404)
+
+Page Two
+
+
 
 
 
