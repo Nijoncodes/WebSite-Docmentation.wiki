@@ -6,23 +6,22 @@ To give you a summary of the website created. I created a website talking about 
 
  Main Web structure
 
-![Web1](https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/11af57e4-e04a-4ffc-a009-3d4140c2a747)
+
 
 Page One 
 
 
-![Web2](https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/b33d4804-3021-4eb8-82fd-fc5e8b69f404)
 
 Page Two
 
-![Web2](https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/57db87aa-86d2-435e-9436-8fcbb0e01b8b)
+
 
 
 
 
 Page three
 
-![Web3](https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/63dd4a3c-64bb-450f-b69f-e00a821839a6)
+
 
 
 
