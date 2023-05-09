@@ -1,0 +1,10 @@
+**# Summary:**
+
+To give you a summary of the website created. I created a website talking about the philosophy of three senin Japanese manga. These Manga are called Vinland Saga, Berserk, and VegaBond. I decided to create a site talking about how to live your life to the fullest. The things life teaches and the lessons we learn from it. The ultimate purpose of the site is to learn how to better live your life to its full potential.
+
+## Website Structure
+
+
+
+
+
