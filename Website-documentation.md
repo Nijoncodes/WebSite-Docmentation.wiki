@@ -12,6 +12,7 @@ To give you a summary of the website created. I created a website talking about 
 
 Page One 
 
+
 <img width="491" alt="Screenshot 2023-05-09 at 2 55 11 PM" src="https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/d8a8d24f-5b29-4156-a3b7-07ace860a2d9">
 
 
@@ -19,7 +20,15 @@ Page Two
 
 <img width="491" alt="Screenshot 2023-05-09 at 3 06 10 PM" src="https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/e55978be-23c7-4980-bb65-bdaa9421d02d">
 
+
+Page Three:
+
+
+
 ### Fuctionality of the website:
+
+
+
 
 
 
