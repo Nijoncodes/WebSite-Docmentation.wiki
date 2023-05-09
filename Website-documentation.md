@@ -4,6 +4,9 @@ To give you a summary of the website created. I created a website talking about 
 
 ## Website Structure
 
+![Web1](https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/11af57e4-e04a-4ffc-a009-3d4140c2a747)
+
+
 
 
 
