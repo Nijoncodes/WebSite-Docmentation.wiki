@@ -6,6 +6,9 @@ To give you a summary of the website created. I created a website talking about 
 
  Main Web structure
 
+<img width="491" alt="Screenshot 2023-05-09 at 3 06 10 PM" src="https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/4f7c9903-e9f1-4e7e-bfca-da732d7ccd7c">
+
+
 
 
 Page One 
