@@ -30,6 +30,12 @@ Page Three:
 
 ### Fuctionality of the website:
 
+Going of the interaction through the website. The first interaction the user can go through is on the main page. As you can see I have put panel/image. When the user clicks the panel it will show them a image and a quote. They will also be able to close the panel as well. Another Page will allow you the user to submit some information. Information such as their phone number, email address, age and birthdate. Another interaction on the page is where the search bar is. This is a quick way to find another page on the website. Interacting with the search bar it will allow that user to type the page on the website they want to view. Simply by searching the name of the webpage. 
+
+
+URL Sample:
+
+
 
 
 
