@@ -23,6 +23,9 @@ Page Two
 
 Page Three:
 
+<img width="470" alt="Screenshot 2023-05-09 at 3 35 09 PM" src="https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/8ebc3a0b-aba4-43d3-8fe1-a835a522030d">
+
+
 
 
 ### Fuctionality of the website:
