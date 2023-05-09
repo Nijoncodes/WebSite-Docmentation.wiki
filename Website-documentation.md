@@ -13,8 +13,6 @@ To give you a summary of the website created. I created a website talking about 
 
 Page One 
 
-<img width="491" alt="Screenshot 2023-05-09 at 2 55 11 PM" src="https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/8dcc005b-e6f8-4744-8def-399551082131">
-
 
 Page Two
 
