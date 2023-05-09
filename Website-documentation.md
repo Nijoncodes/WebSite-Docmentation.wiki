@@ -17,6 +17,10 @@ Page Two
 
 
 
+Page three
+
+![Web3](https://github.com/Nijoncodes/WebSite-Docmentation/assets/117867635/63dd4a3c-64bb-450f-b69f-e00a821839a6)
+
 
 
 
